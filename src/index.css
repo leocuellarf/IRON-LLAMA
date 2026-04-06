@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-llama-red: #ff1f4b;
+  --color-llama-gold: #ffcc00;
+  --color-llama-cyan: #00f3ff;
+  --color-llama-purple: #bc13fe;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-zinc-950 text-zinc-100 antialiased;
+  font-family: var(--font-sans);
+}
+
+.glow-text {
+  text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+.cyber-border {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
+}
